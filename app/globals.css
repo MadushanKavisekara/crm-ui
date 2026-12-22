@@ -33,7 +33,9 @@
 :root[data-theme='dark'] {
   color-scheme: dark;
 }
-.flip * {
+.flip *,
+.flip *::before,
+.flip *::after {
   transition: none !important;
 }
 * {
