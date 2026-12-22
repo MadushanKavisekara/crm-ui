@@ -1,0 +1,203 @@
+{
+  "product": {
+    "name": "Halden",
+    "workspace": "Brasswell Espresso Co.",
+    "metaTitle": "Halden CRM",
+    "metaDescription": "Halden is a CRM for small sales teams. Track people, deals and tasks, with every email, call and note in one timeline.",
+    "readmeTagline": "An open-source CRM interface for small sales teams, with a deal pipeline, contact timelines and tasks."
+  },
+  "team": {
+    "ines": "Ines Holm",
+    "theo": "Theo Brandt",
+    "priya": "Priya Nair",
+    "sol": "Sol Rivera"
+  },
+  "views": {
+    "people": "People",
+    "deals": "Deals",
+    "companies": "Companies",
+    "tasks": "Tasks"
+  },
+  "all": {
+    "people": "All people",
+    "deals": "All deals",
+    "companies": "All companies",
+    "tasks": "All tasks"
+  },
+  "mine": {
+    "people": "My people",
+    "deals": "My deals",
+    "companies": "My companies",
+    "tasks": "My tasks"
+  },
+  "stages": {
+    "new": "New",
+    "contact": "Contacted",
+    "proposal": "Proposal sent",
+    "nego": "Negotiating",
+    "won": "Won",
+    "lost": "Lost"
+  },
+  "sources": {
+    "email": "Email",
+    "phone": "Phone",
+    "web": "Website",
+    "ref": "Referral",
+    "li": "LinkedIn",
+    "show": "Trade show"
+  },
+  "sections": {
+    "stage": "Stage",
+    "source": "Source",
+    "owner": "Owner",
+    "activity": "Activity",
+    "details": "Details",
+    "nextSteps": "Next steps",
+    "alsoAt": "Also at {company}"
+  },
+  "entry": {
+    "email_in": "Email received",
+    "email_out": "Email sent",
+    "note": "Note, team only",
+    "call": "Call logged"
+  },
+  "events": {
+    "created": "came in by",
+    "assigned": "assigned this to",
+    "tookOn": "took this on",
+    "moved": "moved this from {from} to {to}"
+  },
+  "composer": {
+    "email": "Email",
+    "note": "Note",
+    "call": "Call",
+    "emailPlaceholder": "Write to {first}…",
+    "notePlaceholder": "Write a note for your team…",
+    "callPlaceholder": "What did you and {first} talk about?"
+  },
+  "savedReplies": [
+    {
+      "label": "Send the quote",
+      "text": "Hi {first}, the updated quote is attached. Prices hold for 30 days."
+    },
+    {
+      "label": "Book a call",
+      "text": "Hi {first}, do you have 15 minutes for a call this week? Mornings are easiest for me, but I can work around you."
+    },
+    {
+      "label": "Follow up",
+      "text": "Hi {first}, just checking whether you’ve had a chance to look at the proposal. Happy to change anything that doesn’t fit."
+    }
+  ],
+  "fields": {
+    "owner": "Owner",
+    "closes": "Closes",
+    "source": "Source",
+    "email": "Email",
+    "phone": "Phone",
+    "noDate": "No date yet",
+    "notAdded": "Not added",
+    "addStep": "Add a step for tomorrow"
+  },
+  "quick": {
+    "email": "Email",
+    "call": "Call",
+    "task": "Task"
+  },
+  "filters": {
+    "title": "Show only",
+    "unread": "Unread",
+    "due": "Task due today or late",
+    "big": "Worth $10,000 or more",
+    "clear": "Clear filters"
+  },
+  "sort": {
+    "title": "Sort by",
+    "recent": "Latest activity",
+    "value": "Highest value",
+    "name": "Name"
+  },
+  "taskGroups": {
+    "late": "Late",
+    "today": "Today",
+    "week": "Next 7 days",
+    "later": "Later",
+    "done": "Done"
+  },
+  "columns": {
+    "company": "Company",
+    "people": "People",
+    "stage": "Stage",
+    "value": "Value",
+    "last": "Last activity",
+    "owner": "Owner"
+  },
+  "newLead": {
+    "title": "New lead",
+    "name": "Name",
+    "company": "Company",
+    "deal": "Deal",
+    "value": "Value in dollars",
+    "stage": "Stage",
+    "source": "Source",
+    "owner": "Owner",
+    "cancel": "Cancel",
+    "submit": "Add lead",
+    "defaultDeal": "New enquiry"
+  },
+  "search": {
+    "button": "Search",
+    "list": "Name, company or deal",
+    "palette": "Search people, companies, deals",
+    "empty": "No results. Try a company name.",
+    "goTo": "Go to {view}"
+  },
+  "empty": {
+    "list": "Nobody matches this.",
+    "listAction": "Show everyone",
+    "table": "Nothing matches this.",
+    "tableAction": "Clear filters",
+    "column": "No deals here",
+    "columnFiltered": "Hidden by filter"
+  },
+  "toasts": {
+    "email": "Saved to the timeline",
+    "note": "Note saved",
+    "call": "Call logged",
+    "moved": "{first} moved to {stage}",
+    "assigned": "Assigned to {name}",
+    "done": "Done: {task}",
+    "added": "{name} added",
+    "removed": "{name} removed",
+    "unread": "Marked as unread",
+    "copied": "Copied {value}",
+    "copyBlocked": "Your browser blocked copying",
+    "undo": "Undo"
+  },
+  "more": {
+    "unread": "Mark as unread",
+    "copyEmail": "Copy email address",
+    "remove": "Remove lead"
+  },
+  "shortcuts": {
+    "title": "Shortcuts",
+    "search": "Search everything",
+    "newLead": "New lead",
+    "nextPrev": "Next or previous lead",
+    "listSearch": "Search this list",
+    "send": "Send"
+  },
+  "tooltips": {
+    "filters": "Show or hide filters",
+    "details": "Show or hide details",
+    "sort": "Sort the list",
+    "filter": "Filter the list",
+    "attach": "Attach a file",
+    "replies": "Saved replies",
+    "light": "Light mode",
+    "dark": "Dark mode",
+    "move": "Move to another stage",
+    "keyboard": "Keyboard shortcuts"
+  },
+  "open": "{amount} open"
+}

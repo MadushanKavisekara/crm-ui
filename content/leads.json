@@ -1,0 +1,491 @@
+[
+  {
+    "id": "mara",
+    "name": "Mara Okafor",
+    "company": "Tilehouse Coffee",
+    "role": "Owner",
+    "stage": "nego",
+    "value": 18400,
+    "source": "ref",
+    "owner": "ines",
+    "unread": true,
+    "deal": "Two machines, Alder Street shop",
+    "closesInDays": 9,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "3 9:12",
+        "text": "Hi Ines. We got the lease on the Alder Street shop, so I need two of the two-group machines after all."
+      },
+      {
+        "type": "email_out",
+        "when": "3 9:40",
+        "text": "That’s great news. I can hold two from next month’s delivery, $18,400 for the pair. Are you keeping the same grinders as the first shop?"
+      },
+      {
+        "type": "email_in",
+        "when": "3 9:52",
+        "text": "Same grinders, yes. The team knows them and I don’t want to retrain anyone."
+      },
+      {
+        "type": "email_in",
+        "when": "2 16:05",
+        "text": "One worry. The electrician says there’s only one 30 amp line behind the bar. There’s a 20 amp circuit at the back counter, if that helps."
+      },
+      {
+        "type": "note",
+        "when": "2 16:30",
+        "text": "Priya checked the specs: each full-size two-group needs its own 30 amp line. The compact model runs on 20 amp, so offer it for the back counter. It’s $1,150 less."
+      },
+      {
+        "type": "email_out",
+        "when": "1 10:18",
+        "text": "Each full-size machine needs its own 30 amp line, so I’d make the second one our compact model. It runs on your 20 amp circuit and takes $1,150 off, so $17,250 in total."
+      },
+      {
+        "type": "email_in",
+        "when": 14,
+        "text": "That works. Can you send the revised quote today? It’s still over $15,000, so my partner has to sign, and she’s only in tomorrow morning."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Send Mara the $17,250 quote",
+        "dueInDays": 0,
+        "done": false
+      },
+      {
+        "text": "Confirm Alder Street delivery slot",
+        "dueInDays": 2,
+        "done": false
+      },
+      {
+        "text": "Get the electrician’s number from Mara",
+        "dueInDays": -1,
+        "done": true
+      }
+    ]
+  },
+  {
+    "id": "jonah",
+    "name": "Jonah Reyes",
+    "company": "Birch & Bell",
+    "role": "Head of operations",
+    "stage": "contact",
+    "value": 9600,
+    "source": "web",
+    "owner": "ines",
+    "unread": true,
+    "deal": "One grinder model, six cafés",
+    "closesInDays": 21,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "1 11:20",
+        "text": "We run six cafés and every one has a different grinder. Our baristas move between shops, so I’d like one model everywhere."
+      },
+      {
+        "type": "email_out",
+        "when": "1 12:02",
+        "text": "Makes sense, and it’ll make servicing simpler too. Roughly how many kilos does your busiest shop go through in a day?"
+      },
+      {
+        "type": "email_in",
+        "when": 47,
+        "text": "About 11 kg on our busiest day, around 7 on a normal one. Wren says Canal Street is the shop that struggles most."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Pick a grinder that handles 11 kg a day",
+        "dueInDays": 0,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "lucia",
+    "name": "Lucía Fontán",
+    "company": "Hotel Marisma",
+    "role": "Food and beverage manager",
+    "stage": "proposal",
+    "value": 31200,
+    "source": "show",
+    "owner": "priya",
+    "unread": true,
+    "deal": "Breakfast bar and lobby setup",
+    "closesInDays": 14,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "6 15:10",
+        "text": "Good to meet you at the Portland show. The new wing opens in three months and we’ll serve around 140 breakfasts a day, plus the lobby bar."
+      },
+      {
+        "type": "email_out",
+        "when": "5 9:30",
+        "text": "Lovely to meet you too. The proposal is attached: two machines for breakfast, one for the lobby bar, two lobby layouts, installation and training. $31,200 in total."
+      },
+      {
+        "type": "email_in",
+        "when": 130,
+        "text": "Our architect prefers layout B, but she’s drawn the counter at 110 cm. Can the machine sit lower, so staff can still see guests over it?"
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Check if layout B works at 110 cm",
+        "dueInDays": 1,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "gray",
+    "name": "Gray Whitlock",
+    "company": "Ferry Lane Bakery",
+    "role": "Owner",
+    "stage": "new",
+    "value": 4200,
+    "source": "phone",
+    "owner": "sol",
+    "unread": true,
+    "deal": "First espresso machine",
+    "closesInDays": null,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": 205,
+        "text": "I rang earlier about a first espresso machine for the bakery. Budget is around $4,000, a bit more for the right one. Best to call after 2 pm, once the ovens are off."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Call Gray after 2 pm",
+        "dueInDays": 1,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "hana",
+    "name": "Hana Sato",
+    "company": "Kettle Row",
+    "role": "Buyer",
+    "stage": "proposal",
+    "value": 12750,
+    "source": "email",
+    "owner": "ines",
+    "unread": false,
+    "deal": "Brewers for the Hawthorne kiosk",
+    "closesInDays": 11,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "4 10:02",
+        "text": "Could you quote three batch brewers with insulated servers for the Hawthorne kiosk? It’s a tight space, so width matters more than capacity."
+      },
+      {
+        "type": "email_out",
+        "when": "4 14:26",
+        "text": "Quote attached: three narrow-body brewers at $4,250 each, $12,750 in total. Servers are included at that price for 30 days."
+      },
+      {
+        "type": "email_in",
+        "when": "1 13:15",
+        "text": "Thanks, it’s on the agenda for our buying meeting. I’ll come back to you after that."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Ask Hana how the meeting went",
+        "dueInDays": 3,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "lazar",
+    "name": "Lazar Petrov",
+    "company": "Northgate Roasters",
+    "role": "Founder",
+    "stage": "won",
+    "value": 22900,
+    "source": "ref",
+    "owner": "theo",
+    "unread": false,
+    "deal": "Training lab and two-day course",
+    "closesInDays": -4,
+    "messages": [
+      {
+        "type": "email_out",
+        "when": "9 11:00",
+        "text": "The contract is ready for your signature: a three-group machine, three grinders, water filtration, installation and two days of training. $22,900 in total."
+      },
+      {
+        "type": "email_in",
+        "when": "4 8:44",
+        "text": "Signed and sent back. When can you do training? I want our wholesale team ready before we start inviting café customers in."
+      },
+      {
+        "type": "email_out",
+        "when": "4 9:10",
+        "text": "The second week of next month. I’ll be there both days, and I’ll bring extra jugs for the milk session."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Book travel for Northgate training",
+        "dueInDays": 4,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "tudor",
+    "name": "Tudor Neagu",
+    "company": "Common Room",
+    "role": "Café manager",
+    "stage": "won",
+    "value": 6800,
+    "source": "web",
+    "owner": "ines",
+    "unread": false,
+    "deal": "Two-year service plan",
+    "closesInDays": -6,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "8 10:15",
+        "text": "The two-year plan makes sense, especially after the pump failed last time. Let’s go ahead at $6,800."
+      },
+      {
+        "type": "email_out",
+        "when": "6 9:00",
+        "text": "All set. Your first service visit is booked for next month, and parts and call-outs are covered from today."
+      }
+    ],
+    "tasks": []
+  },
+  {
+    "id": "pia",
+    "name": "Pia Lindqvist",
+    "company": "Hotel Marisma",
+    "role": "Procurement manager",
+    "stage": "proposal",
+    "value": 8400,
+    "source": "show",
+    "owner": "priya",
+    "unread": false,
+    "deal": "Brewers for four staff kitchens",
+    "closesInDays": 18,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "5 12:20",
+        "text": "Lucía mentioned you. We also need something simple for the staff kitchens, one on each of our four floors. Nothing that needs a barista."
+      },
+      {
+        "type": "email_out",
+        "when": "5 13:05",
+        "text": "Two brewers per kitchen will cope with shift changes. That’s eight at $1,050, so $8,400. I’ve sent it as its own quote so it can come out of a different budget."
+      },
+      {
+        "type": "email_in",
+        "when": "2 9:31",
+        "text": "Splitting it out helps a lot. It’s with finance now, and they meet next week."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Ask Pia whether finance approved it",
+        "dueInDays": 5,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "alec",
+    "name": "Alec Moreau",
+    "company": "Quayside Offices",
+    "role": "Workplace manager",
+    "stage": "nego",
+    "value": 27500,
+    "source": "li",
+    "owner": "theo",
+    "unread": false,
+    "deal": "Four office machines, 300 staff",
+    "closesInDays": 6,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "7 9:05",
+        "text": "We’re replacing the pod machines on all four floors. 300 people, and most of them want a flat white before 9. Lease or buy?"
+      },
+      {
+        "type": "email_out",
+        "when": "7 10:40",
+        "text": "Leasing is cheaper for the first 26 months, buying after that. To buy outright it’s $27,500 for all four floors. Side-by-side figures attached."
+      },
+      {
+        "type": "email_in",
+        "when": "2 17:48",
+        "text": "We’re leaning towards buying. Can you move on price if we sign this month? Our facilities budget resets after that."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Get discount approved for Quayside",
+        "dueInDays": -1,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "carl",
+    "name": "Carlson Pike",
+    "company": "Little Orbit",
+    "role": "Co-owner",
+    "stage": "new",
+    "value": 5300,
+    "source": "web",
+    "owner": "sol",
+    "unread": false,
+    "deal": "Gas machine for a coffee trailer",
+    "closesInDays": null,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "3 19:22",
+        "text": "Filled in the form on your site. We’re turning an old horse trailer into a coffee cart and need a machine that runs on bottled gas. Most markets have no power for us."
+      },
+      {
+        "type": "email_out",
+        "when": "2 9:15",
+        "text": "A gas-fired one-group machine would suit the trailer, about $5,300 with the gas kit fitted. How many drinks do you expect on a busy market day?"
+      }
+    ],
+    "tasks": []
+  },
+  {
+    "id": "nico",
+    "name": "Nico Casatti",
+    "company": "Studio Forno",
+    "role": "Architect",
+    "stage": "contact",
+    "value": 14100,
+    "source": "li",
+    "owner": "priya",
+    "unread": false,
+    "deal": "Showroom espresso bar",
+    "closesInDays": 30,
+    "messages": [
+      {
+        "type": "email_out",
+        "when": "5 11:30",
+        "text": "I saw the planning notice for the Studio Forno showroom. Is the espresso bar still in? We fitted the bar at Tilehouse Coffee if you’d like to see one working."
+      },
+      {
+        "type": "email_in",
+        "when": "3 14:02",
+        "text": "It is, though the client moved it up to the mezzanine, so the drawings changed. I’ll send the new ones once they’re signed off."
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Chase Nico for the mezzanine drawings",
+        "dueInDays": -2,
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "wren",
+    "name": "Wren Adeyemi",
+    "company": "Birch & Bell",
+    "role": "Head barista",
+    "stage": "contact",
+    "value": 2400,
+    "source": "email",
+    "owner": "ines",
+    "unread": false,
+    "deal": "Training day for nine new starters",
+    "closesInDays": 25,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "4 8:15",
+        "text": "Could you run a training day for our new starters? There are nine of them, and I’d like them confident before Jonah changes the grinders over."
+      },
+      {
+        "type": "email_out",
+        "when": "4 9:45",
+        "text": "Yes, nine fits one session. We usually start at 7 and finish by 3. Which day of the week is quietest for you?"
+      },
+      {
+        "type": "email_in",
+        "when": "3 11:05",
+        "text": "Early in the week is quietest. Could we do it at Canal Street? It’s the only shop with room for two machines side by side."
+      }
+    ],
+    "tasks": []
+  },
+  {
+    "id": "oskar",
+    "name": "Oskar Lund",
+    "company": "Pier Nine Gym",
+    "role": "General manager",
+    "stage": "lost",
+    "value": 3900,
+    "source": "phone",
+    "owner": "sol",
+    "unread": false,
+    "deal": "Juice and coffee counter",
+    "closesInDays": -10,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "12 16:10",
+        "text": "We’ve decided to trial vending machines instead. They’re cheaper to run with no staff behind the counter. Thanks for your time on this."
+      },
+      {
+        "type": "note",
+        "when": "12 16:25",
+        "text": "Lost on staffing, not price. Their vending trial runs six months, so worth a call when it ends."
+      }
+    ],
+    "tasks": []
+  },
+  {
+    "id": "dee",
+    "name": "Dee Marlowe",
+    "company": "Paper Crane Books",
+    "role": "Owner",
+    "stage": "new",
+    "value": 7200,
+    "source": "ref",
+    "owner": "ines",
+    "unread": false,
+    "deal": "Café corner in the bookshop",
+    "closesInDays": null,
+    "messages": [
+      {
+        "type": "email_in",
+        "when": "5 13:48",
+        "text": "Mara at Tilehouse said to talk to you. We want a small café corner by the front window, nothing loud enough to bother the reading room."
+      },
+      {
+        "type": "email_out",
+        "when": "5 15:20",
+        "text": "Thanks for getting in touch, and for Mara’s kind word. A one-group machine is quiet enough for a bookshop. Could I come by and measure up the window?"
+      }
+    ],
+    "tasks": [
+      {
+        "text": "Measure the window at Paper Crane",
+        "dueInDays": 6,
+        "done": false
+      }
+    ]
+  }
+]
